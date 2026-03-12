@@ -1,0 +1,17 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/top.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/reg_b.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/reg_a.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/pc.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/ir.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/controller.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/clock.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/adder.v}
+vlog -vlog01compat -work work +incdir+C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog {C:/Users/valmi/Documents/Quartus/SAP1_P2_SE/Verilog/memory.v}
+

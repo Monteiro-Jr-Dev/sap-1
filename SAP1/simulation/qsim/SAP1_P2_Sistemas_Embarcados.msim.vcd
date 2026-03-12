@@ -1,0 +1,693 @@
+$comment
+	File created using the following command:
+		vcd file SAP1_P2_Sistemas_Embarcados.msim.vcd -direction
+$end
+$date
+	Fri Sep 22 01:12:33 2023
+$end
+$version
+	ModelSim Version 2020.1
+$end
+$timescale
+	1ps
+$end
+
+$scope module controlador_vlg_vec_tst $end
+$var reg 1 ! clk $end
+$var reg 4 " opcode [3:0] $end
+$var reg 1 # rst $end
+$var wire 1 $ out [11] $end
+$var wire 1 % out [10] $end
+$var wire 1 & out [9] $end
+$var wire 1 ' out [8] $end
+$var wire 1 ( out [7] $end
+$var wire 1 ) out [6] $end
+$var wire 1 * out [5] $end
+$var wire 1 + out [4] $end
+$var wire 1 , out [3] $end
+$var wire 1 - out [2] $end
+$var wire 1 . out [1] $end
+$var wire 1 / out [0] $end
+
+$scope module i1 $end
+$var wire 1 0 gnd $end
+$var wire 1 1 vcc $end
+$var wire 1 2 unknown $end
+$var tri1 1 3 devclrn $end
+$var tri1 1 4 devpor $end
+$var tri1 1 5 devoe $end
+$var wire 1 6 ~QUARTUS_CREATED_GND~I_combout $end
+$var wire 1 7 ~QUARTUS_CREATED_UNVM~~busy $end
+$var wire 1 8 ~QUARTUS_CREATED_ADC1~~eoc $end
+$var wire 1 9 ~QUARTUS_CREATED_ADC2~~eoc $end
+$var wire 1 : out[0]~output_o $end
+$var wire 1 ; out[1]~output_o $end
+$var wire 1 < out[2]~output_o $end
+$var wire 1 = out[3]~output_o $end
+$var wire 1 > out[4]~output_o $end
+$var wire 1 ? out[5]~output_o $end
+$var wire 1 @ out[6]~output_o $end
+$var wire 1 A out[7]~output_o $end
+$var wire 1 B out[8]~output_o $end
+$var wire 1 C out[9]~output_o $end
+$var wire 1 D out[10]~output_o $end
+$var wire 1 E out[11]~output_o $end
+$var wire 1 F clk~input_o $end
+$var wire 1 G clk~inputclkctrl_outclk $end
+$var wire 1 H etapa[0]~0_combout $end
+$var wire 1 I rst~input_o $end
+$var wire 1 J rst~inputclkctrl_outclk $end
+$var wire 1 K opcode[0]~input_o $end
+$var wire 1 L opcode[1]~input_o $end
+$var wire 1 M opcode[3]~input_o $end
+$var wire 1 N Mod0|auto_generated|divider|divider|add_sub_2_result_int[1]~1 $end
+$var wire 1 O Mod0|auto_generated|divider|divider|add_sub_2_result_int[2]~3 $end
+$var wire 1 P Mod0|auto_generated|divider|divider|add_sub_2_result_int[3]~4_combout $end
+$var wire 1 Q Mod0|auto_generated|divider|divider|StageOut[8]~5_combout $end
+$var wire 1 R Mod0|auto_generated|divider|divider|add_sub_2_result_int[0]~6_combout $end
+$var wire 1 S Mod0|auto_generated|divider|divider|StageOut[8]~6_combout $end
+$var wire 1 T Mod0|auto_generated|divider|divider|add_sub_3_result_int[1]~0_combout $end
+$var wire 1 U Mod0|auto_generated|divider|divider|add_sub_2_result_int[2]~2_combout $end
+$var wire 1 V Mod0|auto_generated|divider|divider|StageOut[10]~7_combout $end
+$var wire 1 W Mod0|auto_generated|divider|divider|StageOut[10]~11_combout $end
+$var wire 1 X Mod0|auto_generated|divider|divider|StageOut[9]~10_combout $end
+$var wire 1 Y Mod0|auto_generated|divider|divider|add_sub_3_result_int[1]~1 $end
+$var wire 1 Z Mod0|auto_generated|divider|divider|add_sub_3_result_int[2]~3 $end
+$var wire 1 [ Mod0|auto_generated|divider|divider|add_sub_3_result_int[3]~5_cout $end
+$var wire 1 \ Mod0|auto_generated|divider|divider|add_sub_3_result_int[4]~6_combout $end
+$var wire 1 ] Mod0|auto_generated|divider|divider|StageOut[13]~9_combout $end
+$var wire 1 ^ Add0~0_combout $end
+$var wire 1 _ Mod0|auto_generated|divider|divider|add_sub_2_result_int[1]~0_combout $end
+$var wire 1 ` Mod0|auto_generated|divider|divider|StageOut[9]~4_combout $end
+$var wire 1 a Mod0|auto_generated|divider|divider|add_sub_3_result_int[2]~2_combout $end
+$var wire 1 b Mod0|auto_generated|divider|divider|StageOut[14]~8_combout $end
+$var wire 1 c opcode[2]~input_o $end
+$var wire 1 d flag_controle~0_combout $end
+$var wire 1 e flag_controle~1_combout $end
+$var wire 1 f flag_controle~2_combout $end
+$var wire 1 g flag_controle~3_combout $end
+$var wire 1 h flag_controle~4_combout $end
+$var wire 1 i Mux2~0_combout $end
+$var wire 1 j WideOr0~0_combout $end
+$var wire 1 k flag_controle~5_combout $end
+$var wire 1 l Decoder1~0_combout $end
+$var wire 1 m Mux1~0_combout $end
+$var wire 1 n Mux0~0_combout $end
+$var wire 1 o Decoder1~1_combout $end
+$var wire 1 p Decoder1~2_combout $end
+$var wire 1 q flag_controle~6_combout $end
+$var wire 1 r flag_controle~7_combout $end
+$var wire 1 s etapa [2] $end
+$var wire 1 t etapa [1] $end
+$var wire 1 u etapa [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+b0 "
+0#
+0/
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+1'
+1&
+0%
+0$
+00
+11
+x2
+13
+14
+15
+06
+z7
+z8
+z9
+0:
+0;
+0<
+0=
+0>
+0?
+0@
+0A
+1B
+1C
+0D
+0E
+0F
+0G
+1H
+0I
+0J
+0K
+0L
+0M
+0N
+1O
+1P
+0Q
+0R
+0S
+1T
+0U
+0V
+0W
+0X
+0Y
+1Z
+0[
+1\
+0]
+0^
+1_
+0`
+0a
+0b
+0c
+0d
+0e
+0f
+0g
+0h
+0i
+0j
+0k
+0l
+0m
+1n
+1o
+0p
+0q
+0r
+0u
+0t
+0s
+$end
+#30000
+1!
+1F
+1G
+#60000
+0!
+0F
+0G
+1u
+1R
+1Q
+0H
+1p
+0o
+0n
+0B
+0C
+1D
+1Y
+0T
+1%
+0&
+0'
+1]
+1a
+#90000
+1!
+1F
+1G
+#120000
+0!
+0F
+0G
+0u
+1t
+1H
+0p
+1m
+1l
+1@
+1A
+0D
+0%
+1(
+1)
+#150000
+1!
+1F
+1G
+#180000
+0!
+0F
+0G
+1u
+1^
+1X
+0R
+0Q
+0H
+1n
+0m
+0l
+1k
+1?
+0@
+0A
+1B
+1N
+0_
+0Z
+0a
+0Y
+1T
+1'
+0(
+0)
+1*
+1b
+0]
+1U
+1[
+1Z
+1a
+0\
+0[
+1\
+1]
+0]
+#210000
+1!
+1F
+1G
+#240000
+0!
+0F
+0G
+0u
+0t
+1s
+0^
+1H
+1d
+0O
+0U
+0N
+1_
+0n
+1m
+0k
+0?
+1A
+0B
+1O
+1N
+0_
+0P
+0'
+1(
+0*
+1i
+1>
+1P
+1U
+0X
+1+
+1X
+0a
+0b
+1a
+1b
+#270000
+1!
+1F
+1G
+#300000
+0!
+0F
+0G
+1u
+1R
+1Q
+0H
+0m
+0i
+0>
+0A
+1Y
+0T
+0(
+0+
+1]
+0Z
+0a
+1[
+0\
+0b
+0]
+#330000
+1!
+1F
+1G
+#360000
+b1000 "
+b1100 "
+b1110 "
+b1111 "
+0!
+0F
+1M
+1c
+1L
+1K
+0G
+1j
+0d
+0u
+0s
+0X
+0R
+0Q
+1H
+0N
+1_
+1o
+1n
+1B
+1C
+1Z
+1a
+0Y
+1T
+0U
+1&
+1'
+0[
+0a
+1b
+1]
+1\
+0b
+0]
+#390000
+1!
+1F
+1G
+#420000
+0!
+0F
+0G
+1u
+1R
+1Q
+0H
+1p
+0o
+0n
+0B
+0C
+1D
+1Y
+0T
+1%
+0&
+0'
+1]
+1a
+#450000
+1!
+1F
+1G
+#480000
+0!
+0F
+0G
+0u
+1t
+1H
+0p
+1m
+1l
+1@
+1A
+0D
+0%
+1(
+1)
+#510000
+1!
+1F
+1G
+#540000
+0!
+0F
+0G
+1u
+1q
+1^
+1X
+0R
+0Q
+0H
+0m
+0l
+0@
+0A
+1N
+0_
+0Z
+0a
+0Y
+1T
+0(
+0)
+1r
+1b
+0]
+1E
+1U
+1[
+1Z
+1a
+1$
+0\
+0[
+1\
+1]
+0]
+#570000
+1!
+1F
+1G
+#600000
+0!
+0F
+0G
+0u
+0t
+1s
+0q
+0^
+1H
+0O
+0U
+0N
+1_
+1O
+1N
+0_
+0P
+0r
+0E
+1P
+1U
+0X
+0$
+1X
+0a
+0b
+1a
+1b
+#630000
+1!
+1F
+1G
+#660000
+0!
+0F
+0G
+1u
+1R
+1Q
+0H
+1Y
+0T
+1]
+0Z
+0a
+1[
+0\
+0b
+0]
+#690000
+1!
+1F
+1G
+#720000
+b111 "
+b11 "
+0!
+0F
+0M
+0c
+0G
+1d
+0u
+0s
+0X
+0R
+0Q
+1H
+0d
+0N
+1_
+1o
+1n
+1B
+1C
+1Z
+1a
+0Y
+1T
+0U
+1&
+1'
+0[
+0a
+1b
+1]
+1\
+0b
+0]
+#750000
+1!
+1F
+1G
+#780000
+0!
+0F
+0G
+1u
+1R
+1Q
+0H
+1p
+0o
+0n
+0B
+0C
+1D
+1Y
+0T
+1%
+0&
+0'
+1]
+1a
+#810000
+1!
+1F
+1G
+#840000
+0!
+0F
+0G
+0u
+1t
+1H
+0p
+1m
+1l
+1@
+1A
+0D
+0%
+1(
+1)
+#870000
+1!
+1F
+1G
+#900000
+0!
+0F
+0G
+1u
+1q
+1^
+1X
+0R
+0Q
+0H
+0m
+0l
+0@
+0A
+1N
+0_
+0Z
+0a
+0Y
+1T
+0(
+0)
+1b
+0]
+1U
+1[
+1Z
+1a
+0\
+0[
+1\
+1]
+0]
+#930000
+1!
+1F
+1G
+#960000
+0!
+0F
+0G
+0u
+0t
+1s
+0q
+0^
+1H
+1d
+0O
+0U
+0N
+1_
+1O
+1N
+0_
+0P
+1P
+1U
+0X
+1X
+0a
+0b
+1a
+1b
+#990000
+1!
+1F
+1G
+#1000000
